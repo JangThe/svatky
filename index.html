@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Holiday Countdown</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container mt-5">
+    <h1 class="mb-1">🎉 International Holiday Countdown</h1>
+    <p class="text-muted mb-4">Vyberte zemi a uvidíte nejbližší státní svátek</p>
+
+   
+    <div class="mb-4">
+      <button class="btn btn-outline-primary btn-country me-2 active" onclick="selectCountry('CZ', this)">🇨🇿 Česko</button>
+      <button class="btn btn-outline-primary btn-country me-2" onclick="selectCountry('US', this)">🇺🇸 USA</button>
+      <button class="btn btn-outline-primary btn-country" onclick="selectCountry('DE', this)">🇩🇪 Německo</button>
+    </div>
+
+   
+    <div class="card mb-4">
+      <div class="card-body">
+        <h5 class="card-title" id="holidayName">Načítám...</h5>
+        <p class="card-text text-muted" id="holidayDate"></p>
+      </div>
+    </div>
+
+    
+    <div class="row g-3">
+      <div class="col-3">
+        <div class="countdown-box">
+          <div class="countdown-number" id="days">--</div>
+          <div class="countdown-label">Dny</div>
+        </div>
+      </div>
+      <div class="col-3">
+        <div class="countdown-box">
+          <div class="countdown-number" id="hours">--</div>
+          <div class="countdown-label">Hodiny</div>
+        </div>
+      </div>
+      <div class="col-3">
+        <div class="countdown-box">
+          <div class="countdown-number" id="minutes">--</div>
+          <div class="countdown-label">Minuty</div>
+        </div>
+      </div>
+      <div class="col-3">
+        <div class="countdown-box">
+          <div class="countdown-number" id="seconds">--</div>
+          <div class="countdown-label">Sekundy</div>
+        </div>
+      </div>
+    </div>
+
+    <div id="errorMsg" class="alert alert-danger mt-3" style="display:none;">
+      Nepodařilo se načíst data ze serveru.
+    </div>
+  </div>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
